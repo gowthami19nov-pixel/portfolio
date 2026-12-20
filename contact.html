@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Gowthami Y</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="shell">
+  <header class="sidebar">
+    <div>
+      <a class="brand" href="index.html">Gowthami Y<small>Student &amp; web developer</small></a>
+    </div>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Main">
+      <ul class="nav" id="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Personal Details</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="side-foot">gowthami19nov@gmail.com</div>
+  </header>
+  <main class="main">
+
+    <h1 class="page-title">Contact</h1>
+    <p class="lede">Send me a message about an internship, a project or a question.</p>
+    <div class="contact-wrap">
+      <div>
+        <form id="contactForm" novalidate>
+          <label for="name">Name</label>
+          <input id="name" type="text" autocomplete="name"><span class="err"></span>
+          <label for="email">Email</label>
+          <input id="email" type="email" autocomplete="email"><span class="err"></span>
+          <label for="message">Message</label>
+          <textarea id="message"></textarea><span class="err"></span>
+          <button class="btn" type="submit">Send message</button>
+        </form>
+        <p class="ok" role="status"></p>
+      </div>
+      <ul class="contact-list">
+        <li><b>Email</b><a href="mailto:gowthami19nov@gmail.com">gowthami19nov@gmail.com</a></li>
+        <li><b>Phone</b>+91 63641 39231</li>
+        <li><b>Location</b>Tumkur, Karnataka</li>
+        <li><b>GitHub</b><a href="https://github.com/gowthami19nov-pixel" target="_blank" rel="noopener">github.com/gowthami19nov-pixel</a></li>
+        <li><b>LinkedIn</b><a href="https://www.linkedin.com/in/gowthami-y-ba51193a0" target="_blank" rel="noopener">linkedin.com/in/gowthami-y-ba51193a0</a></li>
+      </ul>
+    </div>
+
+  </main>
+</div>
+<button id="toTop" aria-label="Back to top">&uarr;</button>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume | Gowthami Y</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="shell">
+  <header class="sidebar">
+    <div>
+      <a class="brand" href="index.html">Gowthami Y<small>Student &amp; web developer</small></a>
+    </div>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Main">
+      <ul class="nav" id="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Personal Details</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="side-foot">gowthami19nov@gmail.com</div>
+  </header>
+  <main class="main">
+
+    <h1 class="page-title">Resume</h1>
+    <p class="lede">Use the button to print this page or save it as a PDF.</p>
+    <div class="paper resume">
+      <header class="r-top">
+        <img class="r-photo" src="images/resume-photo.jpg" alt="Photo of Gowthami Y">
+        <div>
+          <h1>Gowthami Y</h1>
+          <p class="role">Computer Science &amp; Engineering Student</p>
+        </div>
+        <ul class="r-contact">
+          <li>Tumkur, Karnataka, India</li>
+          <li>gowthami19nov@gmail.com</li>
+          <li>+91 63641 39231</li>
+          <li>github.com/gowthami19nov-pixel</li>
+          <li>linkedin.com/in/gowthami-y-ba51193a0</li>
+        </ul>
+      </header>
+
+      <section class="r-sec">
+        <h2>Summary</h2>
+        <p>5th semester Computer Science and Engineering student with hands-on experience building AI-based applications and responsive websites using Python, Django, OpenCV, MySQL, HTML, CSS and JavaScript. Looking for an internship in software or web development.</p>
+      </section>
+
+      <section class="r-sec">
+        <h2>Education</h2>
+        <div class="r-entry"><span class="t">B.E. in Computer Science and Engineering</span><span class="d">2024 - 2028</span><span class="s">Rajeev Institute of Technology, Hassan &bull; Currently in the 5th semester</span></div>
+        <div class="r-entry"><span class="t">Pre-University (PUC)</span><span class="d">2020 - 2022</span><span class="s">Sarvodaya PU College, Tumkur &bull; 77%</span></div>
+        <div class="r-entry"><span class="t">SSLC (Class 10)</span><span class="d">2020</span><span class="s">Chethana Vidya Mandira, Tumkur &bull; 82%</span></div>
+      </section>
+
+      <section class="r-sec">
+        <h2>Projects</h2>
+        <div class="r-entry"><span class="t">Face Recognition Based Attendance Management System</span><span class="d">Python, OpenCV, MySQL</span><ul><li>Automates student attendance using face recognition, with student, staff and admin dashboards.</li></ul></div>
+        <div class="r-entry"><span class="t">Bharat Sanskriti AI: Indian Culture Assistant</span><span class="d">Python, Django</span><ul><li>AI chatbot that provides information about Indian culture, traditions and heritage.</li></ul></div>
+        <div class="r-entry"><span class="t">NammaNotice</span><span class="d">AI platform</span><ul><li>Helps citizens find government schemes and understand eligibility and application procedures.</li></ul></div>
+        <div class="r-entry"><span class="t">AI-Powered Personalized Tourism and Smart Travel Planning Platform</span><span class="d">AI platform</span><ul><li>Gives personalized travel recommendations and helps users plan trips.</li></ul></div>
+        <div class="r-entry"><span class="t">College Website, GDG Connect Web Challenge</span><span class="d">HTML, CSS, JavaScript</span><ul><li>Built a responsive college website with Home, About, Team, Projects, Resources and Contact pages.</li></ul></div>
+      </section>
+
+      <section class="r-sec">
+        <h2>Skills</h2>
+        <dl class="r-grid">
+          <dt>Programming</dt><dd>Python</dd>
+          <dt>Frameworks and libraries</dt><dd>Django, OpenCV, jQuery</dd>
+          <dt>Web</dt><dd>HTML5, CSS3, JavaScript</dd>
+          <dt>Database</dt><dd>MySQL</dd>
+          <dt>Tools</dt><dd>Git, VS Code</dd>
+        </dl>
+      </section>
+
+      <div class="r-two">
+        <section class="r-sec">
+          <h2>Languages</h2>
+          <p>Kannada, English</p>
+        </section>
+        <section class="r-sec">
+          <h2>Hobbies</h2>
+          <p>Travelling, playing cricket, dancing</p>
+        </section>
+      </div>
+    </div>
+    <div class="btn-row"><button class="btn" id="printResume">Print or save as PDF</button></div>
+
+  </main>
+</div>
+<button id="toTop" aria-label="Back to top">&uarr;</button>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
